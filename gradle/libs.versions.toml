@@ -1,6 +1,6 @@
 [versions]
 agp = "9.4.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 karooExt = "1.1.9"
 androidxCore = "1.19.1"
 androidxLifecycle = "2.11.1"
